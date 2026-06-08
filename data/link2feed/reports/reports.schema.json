@@ -1,0 +1,1 @@
+[{"name":"report_title","evidenceType":"string","typeFidelity":"precise"},{"name":"report_date","evidenceType":"string","typeFidelity":"precise"},{"name":"day_name","evidenceType":"string","typeFidelity":"precise"},{"name":"filename","evidenceType":"string","typeFidelity":"precise"},{"name":"path","evidenceType":"string","typeFidelity":"precise"}]
